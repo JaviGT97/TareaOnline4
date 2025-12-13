@@ -1,0 +1,836 @@
+// ============================================
+// ARCHIVO SCSS CON PERSONALIZACIONES BOOTSTRAP
+// ============================================
+
+// VARIABLES PERSONALIZADAS
+$primary-color: #8B4513;
+$secondary-color: #D2691E;
+$accent-color: #FF6B6B;
+$dark-color: #2C3E50;
+$light-color: #ECF0F1;
+$text-color: #333333;
+$border-color: #E0E0E0;
+$gold-color: #FFD700;
+
+$font-heading: 'Playfair Display', serif;
+$font-body: 'Lato', sans-serif;
+
+$transition: all 0.3s ease;
+$transition-slow: all 0.5s ease;
+
+// Breakpoints
+$breakpoint-mobile: 576px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 992px;
+$breakpoint-large: 1200px;
+
+// ============================================
+// ESTILOS GENERALES
+// ============================================
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $font-body;
+    color: $text-color;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+// ============================================
+// PERSONALIZACIÓN 1: BOTONES BOOTSTRAP
+// ============================================
+// Modificación del componente .btn-primary de Bootstrap
+// Agregamos gradiente, sombra y efectos hover personalizados
+
+.btn-primary {
+    background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+    border: none !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 5px !important;
+    transition: $transition !important;
+    box-shadow: 0 4px 12px rgba(139, 69, 19, 0.2) !important;
+    
+    &:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3) !important;
+        background: linear-gradient(135deg, darken($primary-color, 5%), darken($secondary-color, 5%)) !important;
+    }
+    
+    &:active,
+    &:focus {
+        box-shadow: 0 2px 8px rgba(139, 69, 19, 0.2) !important;
+        transform: translateY(0) !important;
+    }
+}
+
+// ============================================
+// PERSONALIZACIÓN 2: INPUTS DE FORMULARIO
+// ============================================
+// Modificación de los componentes .form-control y .form-select de Bootstrap
+// Agregamos bordes personalizados, transiciones y estilos focus
+
+.form-control,
+.form-select {
+    border: 2px solid $border-color !important;
+    border-radius: 5px !important;
+    padding: 0.75rem 1rem !important;
+    transition: $transition !important;
+    font-family: $font-body !important;
+    
+    &:focus {
+        border-color: $secondary-color !important;
+        box-shadow: 0 0 0 0.2rem rgba(210, 105, 30, 0.25) !important;
+        background-color: #fff !important;
+    }
+    
+    &:disabled {
+        background-color: #f0f0f0 !important;
+        opacity: 0.6 !important;
+        cursor: not-allowed !important;
+    }
+    
+    &.is-valid {
+        border-color: #28a745 !important;
+        
+        &:focus {
+            box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25) !important;
+        }
+    }
+    
+    &.is-invalid {
+        border-color: #dc3545 !important;
+        
+        &:focus {
+            box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25) !important;
+        }
+    }
+}
+
+.form-control::placeholder {
+    color: #999 !important;
+    opacity: 0.7 !important;
+}
+
+// ============================================
+// PERSONALIZACIÓN 3: CARDS DE BOOTSTRAP
+// ============================================
+// Modificación del componente .card de Bootstrap
+// Agregamos sombras personalizadas, bordes redondeados y efectos hover
+
+.card {
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+    transition: $transition !important;
+    overflow: hidden !important;
+    
+    &:hover {
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+        transform: translateY(-5px) !important;
+    }
+    
+    .card-header {
+        background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+        color: white !important;
+        border: none !important;
+        padding: 1.5rem !important;
+        font-weight: 600 !important;
+    }
+    
+    .card-body {
+        padding: 1.5rem !important;
+    }
+    
+    .card-footer {
+        background-color: #f9f9f9 !important;
+        border-top: 1px solid $border-color !important;
+    }
+}
+
+// ============================================
+// ESTILOS ADICIONALES PARA BOOTSTRAP
+// ============================================
+
+// Personalización de alertas
+.alert {
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 1rem 1.5rem !important;
+    
+    &.alert-success {
+        background: linear-gradient(135deg, #4CAF50, #45a049) !important;
+        color: white !important;
+    }
+    
+    &.alert-danger {
+        background: linear-gradient(135deg, #f44336, #e53935) !important;
+        color: white !important;
+    }
+    
+    &.alert-warning {
+        background: linear-gradient(135deg, #ff9800, #f57c00) !important;
+        color: white !important;
+    }
+    
+    &.alert-info {
+        background: linear-gradient(135deg, #2196F3, #1976D2) !important;
+        color: white !important;
+    }
+}
+
+// Personalización de badges
+.badge {
+    padding: 0.5rem 0.75rem !important;
+    border-radius: 20px !important;
+    font-weight: 600 !important;
+    
+    &.badge-primary {
+        background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+    }
+}
+
+// Personalización de navegación
+.nav-tabs {
+    border-bottom: 2px solid $border-color !important;
+    
+    .nav-link {
+        color: $text-color !important;
+        border: none !important;
+        transition: $transition !important;
+        
+        &:hover {
+            color: $secondary-color !important;
+            border-bottom: 3px solid $secondary-color !important;
+        }
+        
+        &.active {
+            color: $primary-color !important;
+            border-bottom: 3px solid $primary-color !important;
+            background: transparent !important;
+        }
+    }
+}
+
+// Personalización de tablas
+.table {
+    border-collapse: collapse !important;
+    
+    thead {
+        background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+        color: white !important;
+        
+        th {
+            border: none !important;
+            padding: 1rem !important;
+            font-weight: 600 !important;
+        }
+    }
+    
+    tbody {
+        tr {
+            transition: $transition !important;
+            
+            &:hover {
+                background-color: rgba($primary-color, 0.05) !important;
+            }
+            
+            td {
+                padding: 0.75rem 1rem !important;
+                border-color: $border-color !important;
+            }
+        }
+    }
+}
+
+// Personalización de paginación
+.pagination {
+    .page-link {
+        color: $primary-color !important;
+        border-color: $border-color !important;
+        transition: $transition !important;
+        
+        &:hover {
+            background-color: $light-color !important;
+            color: $secondary-color !important;
+        }
+        
+        &.active {
+            background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+            border-color: transparent !important;
+        }
+    }
+}
+
+// Personalización de dropdowns
+.dropdown-menu {
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 8px !important;
+    
+    .dropdown-item {
+        transition: $transition !important;
+        
+        &:hover {
+            background: linear-gradient(135deg, rgba($primary-color, 0.1), rgba($secondary-color, 0.1)) !important;
+            color: $secondary-color !important;
+        }
+        
+        &.active {
+            background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+        }
+    }
+}
+
+// Personalización de modales
+.modal-content {
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+    
+    .modal-header {
+        background: linear-gradient(135deg, $primary-color, $secondary-color) !important;
+        color: white !important;
+        border: none !important;
+        
+        .btn-close {
+            filter: brightness(0) invert(1) !important;
+        }
+    }
+    
+    .modal-footer {
+        border-top: 1px solid $border-color !important;
+    }
+}
+
+// ============================================
+// ESTILOS PERSONALIZADOS DEL SITIO
+// ============================================
+
+// NAVBAR
+.navbar-custom {
+    background: rgba($primary-color, 0.95);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    padding: 1rem 0;
+    transition: $transition;
+}
+
+.navbar-brand {
+    font-family: $font-heading;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white !important;
+    transition: $transition;
+    
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    margin: 0 0.5rem;
+    transition: $transition;
+    position: relative;
+    
+    &::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 50%;
+        background-color: $gold-color;
+        transition: $transition;
+        transform: translateX(-50%);
+    }
+    
+    &:hover {
+        color: $gold-color !important;
+        transform: translateY(-2px);
+        
+        &::after {
+            width: 80%;
+        }
+    }
+}
+
+// HERO SECTION
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.carousel-item {
+    height: 100vh;
+}
+
+.carousel-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.7);
+    transition: transform 0.3s ease;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 100;
+    width: 90%;
+    max-width: 800px;
+}
+
+.hero-title {
+    font-family: $font-heading;
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero-tagline {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+.btn-custom {
+    background: linear-gradient(135deg, $primary-color, $secondary-color);
+    color: white;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    transition: $transition;
+    box-shadow: 0 4px 15px rgba($primary-color, 0.3);
+    animation: fadeInUp 1s ease-out 0.6s backwards;
+    
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba($primary-color, 0.4);
+        color: white;
+    }
+    
+    &:active {
+        transform: translateY(-1px);
+    }
+}
+
+// SERVICIOS SECTION
+.servicios-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.section-title {
+    font-family: $font-heading;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: $primary-color;
+    position: relative;
+    
+    &::after {
+        content: '';
+        display: block;
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(135deg, $primary-color, $secondary-color);
+        margin: 1rem auto 0;
+        border-radius: 2px;
+    }
+}
+
+.card-servicio {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: $transition;
+    height: 100%;
+    
+    &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.card-imagen {
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: $transition-slow;
+    }
+}
+
+.card-servicio:hover .card-imagen img {
+    transform: scale(1.1);
+}
+
+.card-servicio .card-titulo {
+    font-family: $font-heading;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $primary-color;
+    padding: 1.5rem 1.5rem 1rem;
+    margin: 0;
+}
+
+.card-servicio .card-texto {
+    padding: 0 1.5rem 1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.btn-leer-mas {
+    display: inline-block;
+    padding: 0.5rem 1.5rem 1.5rem;
+    color: $secondary-color;
+    text-decoration: none;
+    font-weight: 600;
+    transition: $transition;
+    
+    &:hover {
+        color: $primary-color;
+        transform: translateX(5px);
+    }
+}
+
+// GALERIA SECTION
+.galeria-section {
+    padding: 5rem 0;
+    background: white;
+}
+
+.galeria-panel {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: $transition;
+    padding: 1rem;
+    position: relative;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.galeria-imagen {
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: $transition-slow;
+    }
+}
+
+.galeria-panel:hover .galeria-imagen img {
+    transform: scale(1.15);
+}
+
+.galeria-titulo {
+    font-family: $font-heading;
+    font-weight: 700;
+    color: $primary-color;
+    text-align: center;
+    margin: 0;
+}
+
+.galeria-link {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: $primary-color;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: $transition;
+    opacity: 0;
+    
+    &:hover {
+        background: $primary-color;
+        color: white;
+        transform: scale(1.1);
+    }
+}
+
+.galeria-panel:hover .galeria-link {
+    opacity: 1;
+}
+
+// CONTACTO SECTION
+.contacto-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, $dark-color 0%, lighten($dark-color, 10%) 100%);
+    color: white;
+    
+    .section-title {
+        color: white;
+    }
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    
+    i {
+        font-size: 1.5rem;
+        color: $gold-color;
+        margin-right: 1rem;
+        width: 30px;
+        flex-shrink: 0;
+    }
+    
+    p {
+        margin: 0;
+        line-height: 1.6;
+    }
+}
+
+.redes-sociales {
+    margin-top: 2rem;
+    
+    h5 {
+        margin-bottom: 1rem;
+        color: $gold-color;
+    }
+}
+
+.social-link {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    color: white;
+    margin-right: 0.5rem;
+    transition: $transition;
+    text-decoration: none;
+    
+    &:hover {
+        background: $gold-color;
+        color: $dark-color;
+        transform: translateY(-3px);
+    }
+}
+
+.mapa-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    
+    iframe {
+        display: block;
+    }
+}
+
+// REGISTRO SECTION
+.registro-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.form-registro {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-control-custom {
+    border: 2px solid $border-color;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: $transition;
+    
+    &:focus {
+        border-color: $secondary-color;
+        box-shadow: 0 0 0 0.2rem rgba($secondary-color, 0.25);
+        outline: none;
+    }
+}
+
+.btn-block {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+// FOOTER
+.footer-section {
+    background: #1a1a1a;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    
+    p {
+        margin: 0.5rem 0;
+    }
+    
+    i {
+        color: $accent-color;
+    }
+}
+
+// ============================================
+// ANIMACIONES
+// ============================================
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// ============================================
+// MIXINS REUTILIZABLES
+// ============================================
+
+@mixin transition($property: all, $duration: 0.3s, $timing: ease) {
+    transition: $property $duration $timing;
+}
+
+@mixin gradient($color1, $color2) {
+    background: linear-gradient(135deg, $color1, $color2);
+}
+
+@mixin shadow($level: 1) {
+    @if $level == 1 {
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    } @else if $level == 2 {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    } @else if $level == 3 {
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+}
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// ============================================
+// RESPONSIVE
+// ============================================
+@media (max-width: $breakpoint-tablet) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-tagline {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    
+    .card-servicio .card-titulo {
+        font-size: 1.3rem;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+        
+        i {
+            margin-right: 0;
+            margin-bottom: 0.5rem;
+        }
+    }
+}
+
+@media (max-width: $breakpoint-mobile) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-tagline {
+        font-size: 1rem;
+    }
+    
+    .btn-custom {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .servicios-section,
+    .galeria-section,
+    .contacto-section,
+    .registro-section {
+        padding: 3rem 0;
+    }
+    
+    .form-registro {
+        padding: 1.5rem;
+    }
+}

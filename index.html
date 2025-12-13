@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Gourmet - Experiencia Culinaria Única</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">
+                <img src="px-conversions/logo-vectorizado.svg" alt="Logo Gourmet" width="50" height="50"
+                    class="d-inline-block align-text-top me-2">
+                Gourmet
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION CON CARRUSEL -->
+    <section id="inicio" class="hero-section">
+        <div id="carouselHero" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-image" style="background-image: url('px-conversions/carrusel-1.webp');">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-image" style="background-image: url('px-conversions/carrusel-2.webp');">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-image" style="background-image: url('px-conversions/carrusel-3.webp');">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-image" style="background-image: url('px-conversions/carrusel-4.webp');">
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Experiencia Culinaria Única</h1>
+            <p class="hero-tagline">Descubre los sabores más exquisitos en un ambiente elegante</p>
+            <a href="#servicios" class="btn btn-custom">Explorar Menú</a>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="servicios-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card-servicio">
+                        <div class="card-imagen">
+                            <img src="px-conversions/comida-fresca.webp" alt="Comida Fresca">
+                        </div>
+                        <h5 class="card-titulo">Comida Fresca</h5>
+                        <p class="card-texto">Ingredientes seleccionados diariamente para garantizar la máxima calidad y
+                            frescura en cada plato.</p>
+                        <a href="#" class="btn-leer-mas">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card-servicio">
+                        <div class="card-imagen">
+                            <img src="px-conversions/ambiente-acogedor.webp" alt="Ambiente Acogedor">
+                        </div>
+                        <h5 class="card-titulo">Ambiente Acogedor</h5>
+                        <p class="card-texto">Disfrutarás de un espacio elegante y confortable, perfecto para cenas
+                            especiales y reuniones.</p>
+                        <a href="#" class="btn-leer-mas">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card-servicio">
+                        <div class="card-imagen">
+                            <img src="px-conversions/chef-experimentado.webp" alt="Chef Experimentado">
+                        </div>
+                        <h5 class="card-titulo">Chef Experimentado</h5>
+                        <p class="card-texto">Nuestro chef cuenta con más de 20 años de experiencia en la cocina
+                            internacional de alta categoría.</p>
+                        <a href="#" class="btn-leer-mas">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card-servicio">
+                        <div class="card-imagen">
+                            <img src="px-conversions/servicio-premium.webp" alt="Servicio Premium">
+                        </div>
+                        <h5 class="card-titulo">Servicio Premium</h5>
+                        <p class="card-texto">Atención personalizada y servicio de excelencia para que tu experiencia
+                            sea inolvidable.</p>
+                        <a href="#" class="btn-leer-mas">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="galeria-section">
+        <div class="container">
+            <h2 class="section-title">Galería de Platos</h2>
+            <div class="row g-3">
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #FFE5B4;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/entrada-especial.webp" alt="Entrada Especial">
+                        </div>
+                        <h6 class="galeria-titulo">Entrada Especial</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Entrada Especial', 'px-conversions/entrada-especial.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #E0F7FA;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/plato-principal.webp" alt="Plato Principal">
+                        </div>
+                        <h6 class="galeria-titulo">Plato Principal</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Plato Principal', 'px-conversions/plato-principal.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #FFF9C4;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/tortitas-deliciosas.webp" alt="Tortitas Deliciosas">
+                        </div>
+                        <h6 class="galeria-titulo">Tortitas Deliciosas</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Tortitas Deliciosas', 'px-conversions/tortitas-deliciosas.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #F3E5F5;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/postre-delicioso.webp" alt="Postre Delicioso">
+                        </div>
+                        <h6 class="galeria-titulo">Postre Delicioso</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Postre Delicioso', 'px-conversions/postre-delicioso.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #FCE4EC;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/tapas-variadas.webp" alt="Tapas Variadas">
+                        </div>
+                        <h6 class="galeria-titulo">Tapas Variadas</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Tapas Variadas', 'px-conversions/tapas-variadas.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #E8F5E9;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/ensalada-fresca.webp" alt="Ensalada Fresca">
+                        </div>
+                        <h6 class="galeria-titulo">Ensalada Fresca</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Ensalada Fresca', 'px-conversions/ensalada-fresca.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #FBE9E7;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/carne-asada.webp" alt="Carne Asada">
+                        </div>
+                        <h6 class="galeria-titulo">Carne Asada</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Carne Asada', 'px-conversions/carne-asada.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #EDE7F6;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/pescado-fresco.webp" alt="Pescado Fresco">
+                        </div>
+                        <h6 class="galeria-titulo">Pescado Fresco</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Pescado Fresco', 'px-conversions/pescado-fresco.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="galeria-panel" style="background-color: #E0F2F1;">
+                        <div class="galeria-imagen">
+                            <img src="px-conversions/mariscos-selectos.webp" alt="Mariscos Selectos">
+                        </div>
+                        <h6 class="galeria-titulo">Mariscos Selectos</h6>
+                        <a href="javascript:void(0)" class="galeria-link"
+                            onclick="abrirImagen('Mariscos Selectos', 'px-conversions/mariscos-selectos.webp')">
+                            <i class="fas fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="info-box">
+                        <h2 class="section-title">Restaurante Gourmet</h2>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p><strong>Dirección:</strong> Calle Principal 123, Madrid, España</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p><strong>Teléfono:</strong> +34 912 345 678</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <p><strong>Email:</strong> info@restaurantegourmet.es</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <p><strong>Horario:</strong> Lunes a Domingo, 12:00 - 23:00</p>
+                        </div>
+                        <div class="redes-sociales">
+                            <h5>Síguenos en Redes Sociales</h5>
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-12">
+                    <div class="mapa-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.0851039099446!2d-3.7492679!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4226c5d7e5e5e5%3A0x1234567890!2sMadrid%2C%20Spain!5e0!3m2!1ses!2ses!4v1234567890"
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTRO -->
+    <section id="registro" class="registro-section">
+        <div class="container">
+            <h2 class="section-title">Regístrate en Nuestro Newsletter</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <form class="form-registro" onsubmit="handleFormSubmit(event)">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control form-control-custom"
+                                    placeholder="Nombre Completo" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control form-control-custom"
+                                    placeholder="Correo Electrónico" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="tel" class="form-control form-control-custom" placeholder="Teléfono"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <select class="form-select form-control-custom" required>
+                                    <option value="">Selecciona tu preferencia</option>
+                                    <option value="carnes">Carnes</option>
+                                    <option value="pescados">Pescados</option>
+                                    <option value="vegetariano">Vegetariano</option>
+                                    <option value="postres">Postres</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control form-control-custom" rows="3"
+                                    placeholder="Mensaje (opcional)"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terminos" required>
+                                    <label class="form-check-label" for="terminos">
+                                        Acepto los términos y condiciones
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-custom btn-block">Enviar Registro</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container">
+            <p>&copy; 2024 Restaurante Gourmet. Todos los derechos reservados.</p>
+            <p>Diseñado con <i class="fas fa-heart"></i> para ofrecerte la mejor experiencia culinaria.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Función para abrir imagen en ventana emergente
+        function abrirImagen(titulo, imagenUrl) {
+            const ventana = window.open('', 'imagen', 'width=800,height=600,resizable=yes,scrollbars=yes');
+
+            ventana.document.write(`
+                <!DOCTYPE html>
+                <html lang="es">
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>${titulo}</title>
+                    <style>
+                        * {
+                            margin: 0;
+                            padding: 0;
+                            box-sizing: border-box;
+                        }
+                        body {
+                            background: linear-gradient(135deg, #2C3E50, #34495E);
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            min-height: 100vh;
+                            font-family: 'Lato', sans-serif;
+                            padding: 2rem;
+                        }
+                        .contenedor {
+                            background: white;
+                            padding: 2rem;
+                            border-radius: 10px;
+                            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+                            max-width: 90%;
+                            text-align: center;
+                        }
+                        h1 {
+                            color: #8B4513;
+                            margin-bottom: 1.5rem;
+                            font-family: 'Playfair Display', serif;
+                            font-size: 2rem;
+                        }
+                        .imagen-container {
+                            width: 100%;
+                            max-width: 700px;
+                            margin: 0 auto 1.5rem;
+                            border-radius: 8px;
+                            overflow: hidden;
+                        }
+                        .imagen-container img {
+                            width: 100%;
+                            height: auto;
+                            display: block;
+                        }
+                        p {
+                            color: #666;
+                            margin-bottom: 1rem;
+                            line-height: 1.6;
+                        }
+                        .btn-cerrar {
+                            background: linear-gradient(135deg, #8B4513, #D2691E);
+                            color: white;
+                            border: none;
+                            padding: 0.75rem 2rem;
+                            border-radius: 5px;
+                            cursor: pointer;
+                            font-size: 1rem;
+                            font-weight: 600;
+                            transition: all 0.3s ease;
+                        }
+                        .btn-cerrar:hover {
+                            transform: translateY(-2px);
+                            box-shadow: 0 4px 12px rgba(139, 69, 19, 0.3);
+                        }
+                    </style>
+                </head>
+                <body>
+                    <div class="contenedor">
+                        <h1>${titulo}</h1>
+                        <div class="imagen-container">
+                            <img src="${imagenUrl}" alt="${titulo}">
+                        </div>
+                        <p>Esta es una vista ampliada de <strong>${titulo}</strong> del Restaurante Gourmet.</p>
+                        <p>Disfruta de nuestros deliciosos platos preparados con ingredientes frescos y técnicas culinarias de primera clase.</p>
+                        <button class="btn-cerrar" onclick="window.close()">Cerrar Ventana</button>
+                    </div>
+                </body>
+                </html>
+            `);
+        }
+
+        // Manejo del formulario
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const form = event.target;
+            const nombre = form.querySelector('input[placeholder="Nombre Completo"]').value;
+            const email = form.querySelector('input[placeholder="Correo Electrónico"]').value;
+            const telefono = form.querySelector('input[placeholder="Teléfono"]').value;
+            const preferencia = form.querySelector('select').value;
+
+            if (!nombre || !email || !telefono || !preferencia) {
+                alert('Por favor, completa todos los campos requeridos.');
+                return;
+            }
+
+            const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!regexEmail.test(email)) {
+                alert('Por favor, ingresa un correo electrónico válido.');
+                return;
+            }
+
+            const regexTelefono = /^\d{9,}$/;
+            if (!regexTelefono.test(telefono.replace(/\D/g, ''))) {
+                alert('Por favor, ingresa un teléfono válido (al menos 9 dígitos).');
+                return;
+            }
+
+            mostrarMensajeExito(nombre);
+            form.reset();
+        }
+
+        // Mostrar mensaje de éxito
+        function mostrarMensajeExito(nombre) {
+            const alerta = document.createElement('div');
+            alerta.innerHTML = `
+                <div style="position: fixed; top: 20px; right: 20px; background: linear-gradient(135deg, #4CAF50, #45a049); color: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); z-index: 9999; animation: slideIn 0.5s ease-out; max-width: 400px;">
+                    <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+                        <i class="fas fa-check-circle" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                        <h4 style="margin: 0.5rem 0; color: white;">¡Registro Exitoso!</h4>
+                        <p style="margin: 0.5rem 0; font-size: 0.95rem;">Hola ${nombre}, gracias por registrarte en nuestro newsletter.</p>
+                        <p style="margin: 0.5rem 0; font-size: 0.95rem;">Pronto recibirás nuestras ofertas especiales y novedades.</p>
+                    </div>
+                </div>
+            `;
+
+            const estilo = document.createElement('style');
+            estilo.textContent = `
+                @keyframes slideIn {
+                    from {
+                        opacity: 0;
+                        transform: translateX(100px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateX(0);
+                    }
+                }
+            `;
+
+            document.head.appendChild(estilo);
+            document.body.appendChild(alerta);
+
+            setTimeout(() => {
+                alerta.remove();
+            }, 5000);
+        }
+
+        // Smooth scroll para enlaces
+        document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+            enlace.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Inicializar carrusel
+        const carousel = document.querySelector('#carouselHero');
+        if (carousel) {
+            new bootstrap.Carousel(carousel, {
+                interval: 5000,
+                wrap: true
+            });
+        }
+
+        console.log('✓ Página web con imágenes inicializada correctamente');
+    </script>
+</body>
+
+</html>
